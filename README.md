@@ -1,12 +1,14 @@
 # 👨‍💻 Данила Киселёв  
 
 <div align="center">
-  <img src="https://avatars.mds.yandex.net/i?id=93dc1e0bfe367387920cc87e3ded16e9_l-7012054-images-thumbs&n=13" 
-       alt="Фото Дмитрия Киселёва" 
-       width="250" 
-       style="border-radius: 50%; border: 3px solid #2d3436; margin: 20px 0;">
-  
-  *Студент РУТ МИИТ • Веб-разработчик в процессе становления*
+  <img src="https://avatars.mds.yandex.net/i?id=93dc1e0bfe367387920cc87e3ded16e9_l-7012054-images-thumbs&n=13"" 
+       alt="Фото Данилы Киселёва" 
+       width="200" 
+       style="border-radius: 50%; border: 4px solid #4d6bff; box-shadow: 0 4px 12px rgba(0,0,0,0.1);">
+</div>
+
+<div align="center" style="margin-top: 15px; font-style: italic; color: #666;">
+  Студент РУТ МИИТ • Веб-разработчик в процессе становления
 </div>
 
 ---
